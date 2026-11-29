@@ -18,7 +18,12 @@
   </Folder>
   <Folder Name="/ci/">
     <File Path=".github/workflows/ci.yml" />
+    <File Path=".github/workflows/claude-code-review.yml" />
+    <File Path=".github/workflows/claude.yml" />
+    <File Path=".github/workflows/codeql.yml" />
+    <File Path=".github/workflows/lock-files.yml" />
     <File Path=".github/workflows/release.yml" />
+    <File Path=".github/workflows/reproducible.yml" />
     <File Path="renovate.json" />
   </Folder>
   <Folder Name="/docs/">
