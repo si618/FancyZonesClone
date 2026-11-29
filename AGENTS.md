@@ -50,8 +50,9 @@ These decisions depart from the opinions on purpose, so don't change them back:
 
 ### Pull request descriptions
 
-A pull request squash-merges with its description as the commit body. GitHub renders the description as Markdown, but `git log` shows it as plain text wrapped at 72 characters, so write it to read well both ways. These rules follow the [awesome-humans writing style](https://awesome-humans.net/conventions/writing-style/#commit-messages-and-pull-requests).
+A pull request squash-merges with its description as the commit body. GitHub renders the description as Markdown, and wraps it at 72 characters when it builds the commit, so write it to read well both ways. These rules follow the [awesome-humans writing style](https://awesome-humans.net/conventions/writing-style/#commit-messages-and-pull-requests).
 
+- **Write each paragraph on one line.** Don't wrap the description by hand: GitHub wraps it, and only the title has the 72-character limit.
 - **Start with `## What changed`.** Describe the change as a reader sees it, not file by file, and say what you ran to check it.
 - **Follow with `## Why`.** State the problem or the decision in the present tense, as the code stands without the change.
 - **Add another `##` section only for something the merged commit needs,** such as a setting to turn on before a workflow works. Put merge logistics, such as which branches need a rebase, in a comment, because the description becomes history.
