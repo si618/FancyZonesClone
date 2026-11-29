@@ -4,7 +4,7 @@ using Microsoft.Extensions.Time.Testing;
 
 namespace FancyZonesClone.Core.Tests.Diagnostics;
 
-public class FileLoggerProviderTests
+public sealed class FileLoggerProviderTests
 {
     private static readonly DateTimeOffset _start = new(2026, 11, 26, 9, 30, 15, 250, TimeSpan.Zero);
     private static readonly EventId _event = new(201);

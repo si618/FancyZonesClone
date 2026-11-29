@@ -7,7 +7,7 @@ using FancyZonesClone.Core.Presentation;
 
 namespace FancyZonesClone.Core.Tests.Presentation;
 
-public class MonitorLayoutViewModelTests
+public sealed class MonitorLayoutViewModelTests
 {
     private static readonly MonitorDescriptor _monitor = new(
         1, new MonitorIdentity("GSM7863", "4&a&0&UID1"), new PixelRect(0, 0, 3000, 1000), new PixelRect(0, 0, 3000, 1000), 1);

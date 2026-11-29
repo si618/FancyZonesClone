@@ -2,7 +2,7 @@ using FancyZonesClone.Core.Presentation;
 
 namespace FancyZonesClone.Core.Tests.Presentation;
 
-public class AboutTextTests
+public sealed class AboutTextTests
 {
     [Test]
     [Arguments("1.2.0+3f2a9c1d8e7b6a5f4e3d2c1b0a9f8e7d6c5b4a39", "1.2.0 (3f2a9c1)")]

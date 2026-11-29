@@ -3,7 +3,7 @@ using FancyZonesClone.Core.Presentation;
 
 namespace FancyZonesClone.Core.Tests.Presentation;
 
-public class HelpTextTests
+public sealed class HelpTextTests
 {
     private const string ConfigPath = @"C:\Users\me\AppData\Roaming\FancyZonesClone\config.json";
 

@@ -5,7 +5,7 @@ using FancyZonesClone.Core.Snapping;
 
 namespace FancyZonesClone.Core.Tests.Snapping;
 
-public class MonitorZoneCacheTests
+public sealed class MonitorZoneCacheTests
 {
     private static readonly MonitorDescriptor _left = new(
         1, new MonitorIdentity("GSM7863", "4&1&0&UID1"), new PixelRect(0, 0, 1920, 1080), new PixelRect(0, 0, 1920, 1040), 1);

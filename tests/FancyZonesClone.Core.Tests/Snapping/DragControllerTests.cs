@@ -7,7 +7,7 @@ using FancyZonesClone.Core.Snapping;
 
 namespace FancyZonesClone.Core.Tests.Snapping;
 
-public class DragControllerTests
+public sealed class DragControllerTests
 {
     private const nint Window = 0x1234;
 

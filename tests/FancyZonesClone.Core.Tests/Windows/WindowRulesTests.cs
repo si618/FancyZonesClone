@@ -3,7 +3,7 @@ using FancyZonesClone.Core.Windows;
 
 namespace FancyZonesClone.Core.Tests.Windows;
 
-public class WindowRulesTests
+public sealed class WindowRulesTests
 {
     private static readonly WindowTraits _appWindow = new(
         IsMinimized: false,

@@ -2,7 +2,7 @@ using FancyZonesClone.Core.Geometry;
 
 namespace FancyZonesClone.Core.Tests.Geometry;
 
-public class PixelRectTests
+public sealed class PixelRectTests
 {
     [Test]
     public async Task ToString_ZoneRectangle_ShowsCornersAndSize()

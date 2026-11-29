@@ -4,7 +4,7 @@ using FancyZonesClone.Core.Layouts;
 
 namespace FancyZonesClone.Core.Tests.Layouts;
 
-public class ZoneSetTests
+public sealed class ZoneSetTests
 {
     private static readonly ZoneSet _threeColumns = new(ZoneCalculator.Columns(300, 100, 3, spacing: 0), sensitivityRadius: 20);
 
