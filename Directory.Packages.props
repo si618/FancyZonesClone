@@ -24,7 +24,7 @@
   </ItemGroup>
 
   <ItemGroup Label="Analyzers">
-    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.342" />
+    <PackageVersion Include="Meziantou.Analyzer" Version="3.0.344" />
     <PackageVersion Include="Microsoft.CodeAnalysis.BannedApiAnalyzers" Version="5.6.0" />
   </ItemGroup>
 
@@ -32,7 +32,7 @@
        here would override it through transitive pinning. -->
   <ItemGroup Label="Testing">
     <!-- FakeTimeProvider, for the log's timestamps (opinions/testing.md). -->
-    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.0" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
     <PackageVersion Include="TUnit" Version="1.87.12" />
   </ItemGroup>
 
