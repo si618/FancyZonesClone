@@ -3,7 +3,7 @@ using Microsoft.Extensions.Time.Testing;
 
 namespace FancyZonesClone.Core.Tests.Diagnostics;
 
-public class RepeatedFailureFilterTests
+public sealed class RepeatedFailureFilterTests
 {
     private static readonly DateTimeOffset _start = new(2026, 11, 26, 9, 30, 0, TimeSpan.Zero);
     private static readonly TimeSpan _quietPeriod = TimeSpan.FromMinutes(1);

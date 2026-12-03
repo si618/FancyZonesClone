@@ -5,7 +5,7 @@ using FancyZonesClone.Core.Snapping;
 
 namespace FancyZonesClone.Core.Tests.Snapping;
 
-public class ZoneHighlighterTests
+public sealed class ZoneHighlighterTests
 {
     private static readonly ZoneSet _fourColumns = new(ZoneCalculator.Columns(400, 100, 4, spacing: 0), sensitivityRadius: 20);
 

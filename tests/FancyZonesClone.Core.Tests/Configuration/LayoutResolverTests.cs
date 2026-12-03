@@ -5,7 +5,7 @@ using FancyZonesClone.Core.Monitors;
 
 namespace FancyZonesClone.Core.Tests.Configuration;
 
-public class LayoutResolverTests
+public sealed class LayoutResolverTests
 {
     [Test]
     public async Task Resolve_ExactAndDeviceOnlyMatches_PrefersTheExactConnection()

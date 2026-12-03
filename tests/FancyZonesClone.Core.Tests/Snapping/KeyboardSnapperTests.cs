@@ -6,7 +6,7 @@ using FancyZonesClone.Core.Snapping;
 
 namespace FancyZonesClone.Core.Tests.Snapping;
 
-public class KeyboardSnapperTests
+public sealed class KeyboardSnapperTests
 {
     private static readonly MonitorDescriptor _monitor = new(
         7, new MonitorIdentity("AOC3279", "4&1&0&UID3"), new PixelRect(-2560, 0, 0, 1440), new PixelRect(-2560, 0, 0, 1392), 3);

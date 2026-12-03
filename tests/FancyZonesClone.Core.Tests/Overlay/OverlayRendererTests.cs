@@ -5,7 +5,7 @@ using FancyZonesClone.Core.Overlay;
 
 namespace FancyZonesClone.Core.Tests.Overlay;
 
-public class OverlayRendererTests
+public sealed class OverlayRendererTests
 {
     private static readonly OverlayStyle _style = new(
         Zone: new RgbColor(0, 0, 255),

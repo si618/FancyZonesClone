@@ -3,7 +3,7 @@ using FancyZonesClone.Core.Monitors;
 
 namespace FancyZonesClone.Core.Tests.Monitors;
 
-public class MonitorIdentityTests
+public sealed class MonitorIdentityTests
 {
     [Test]
     public async Task FromDeviceInterfaceName_DisplayInterfacePath_SplitsDeviceAndInstance()

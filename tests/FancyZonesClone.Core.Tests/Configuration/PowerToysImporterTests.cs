@@ -6,7 +6,7 @@ using FancyZonesClone.Core.Monitors;
 
 namespace FancyZonesClone.Core.Tests.Configuration;
 
-public class PowerToysImporterTests
+public sealed class PowerToysImporterTests
 {
     private const string WideCanvasId = "{EEAD6306-0AB6-46F2-907B-B65D695C587F}";
     private const string SplitGridId = "{589B1027-5C18-4B14-B182-BD3FE2F91A0E}";

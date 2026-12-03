@@ -6,3 +6,6 @@ artifacts/
 .idea/
 .vs/
 *.user
+
+# Test results that dotnet test writes to the working directory
+TestResults/

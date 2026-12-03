@@ -4,7 +4,7 @@ using FancyZonesClone.Core.Layouts;
 
 namespace FancyZonesClone.Core.Tests.Layouts;
 
-public class ZoneCalculatorTests
+public sealed class ZoneCalculatorTests
 {
     [Test]
     public async Task Columns_ThreeZonesWithSpacing_SplitsRemainingWidthEqually()

@@ -3,7 +3,7 @@ using FancyZonesClone.Core.Windows;
 
 namespace FancyZonesClone.Core.Tests.Windows;
 
-public class WindowRulesTests
+public sealed class WindowRulesTests
 {
     private static readonly WindowTraits _appWindow = new(
         IsMinimized: false,
@@ -120,7 +120,8 @@ public class WindowRulesTests
     [Test]
     public async Task IsExcluded_EntryOccursInFolderAndFileName_MatchesOnTheLastOccurrence()
     {
-        // Arrange: FancyZones tests the entry's last occurrence, which here is the file name.
+        // Arrange
+        // FancyZones tests the entry's last occurrence, which here is the file name.
         const string Path = @"C:\tools\git\git.exe";
 
         // Act

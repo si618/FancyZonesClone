@@ -6,7 +6,7 @@ using FancyZonesClone.Core.Monitors;
 
 namespace FancyZonesClone.Core.Tests.Configuration;
 
-public class ConfigStoreTests
+public sealed class ConfigStoreTests
 {
     [Test]
     public async Task Deserialize_SerializedConfig_RoundTripsLayoutsAndAssignments()

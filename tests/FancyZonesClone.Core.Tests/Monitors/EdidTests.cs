@@ -3,7 +3,7 @@ using FancyZonesClone.Core.Monitors;
 
 namespace FancyZonesClone.Core.Tests.Monitors;
 
-public class EdidTests
+public sealed class EdidTests
 {
     [Test]
     public async Task ReadSerialNumber_SerialDescriptorAfterTimingAndName_ReturnsItsText()
