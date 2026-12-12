@@ -33,7 +33,7 @@
   <ItemGroup Label="Testing">
     <!-- FakeTimeProvider, for the log's timestamps (opinions/testing.md). -->
     <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="11.0.1" />
-    <PackageVersion Include="TUnit" Version="1.87.12" />
+    <PackageVersion Include="TUnit" Version="1.92.0" />
   </ItemGroup>
 
 </Project>
