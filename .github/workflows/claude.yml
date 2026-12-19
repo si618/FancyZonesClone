@@ -123,13 +123,14 @@ jobs:
           # that command and denies the wrapper too
           # (src/modes/tag/index.ts:235-251, src/modes/agent/parse-tools.ts:126-150), and Claude couldn't push.
           #
-          # Three Read deny rules, in the path syntax of code.claude.com/docs/en/permissions, close the places that hold
-          # a token. Read(./.git/**), relative to the working directory: .git/config holds the app's token in origin's
+          # Read deny rules, in the path syntax of code.claude.com/docs/en/permissions, close the places that hold a
+          # token. Read(./.git/**), relative to the working directory: .git/config holds the app's token in origin's
           # URL. Read(//proc/**), from the filesystem root: the action's process, Claude's own, and the MCP servers hold
-          # the token in their environment or command line, which /proc/<pid>/environ and cmdline expose. Claude's Read
-          # tool runs outside the scrub's PID namespace, so nothing else hides them from it. Read(~/.claude/**), from
-          # the home directory: the action writes the settings input, with the read-only token, to
-          # ~/.claude/settings.json (base-action/src/setup-claude-code-settings.ts:66), and Claude Code keeps its
+          # the token in their environment or command line, which /proc/<pid>/environ and cmdline expose, and
+          # Read(//dev/fd/**) and Read(//dev/std*) close the links into /proc/self/fd, which the /proc rule alone
+          # doesn't stop. Claude's Read tool runs outside the scrub's PID namespace, so nothing else hides them from it.
+          # Read(~/.claude/**), from the home directory: the action writes the settings input, with the read-only token,
+          # to ~/.claude/settings.json (base-action/src/setup-claude-code-settings.ts:66), and Claude Code keeps its
           # transcripts there. A Read deny rule covers Grep and Glob too. Edit(./.git/**) stops an edit to git's config
           # or hooks, which the wrappers would then run.
           #
@@ -144,7 +145,7 @@ jobs:
           # write-access check, and git-push.sh, which pushes only to the session's own branch.
           claude_args: >-
             --allowedTools "Edit(./**),Bash(dotnet restore:*),Bash(dotnet build:*),Bash(dotnet test:*),Bash(dotnet format:*),Bash(gh pr view:*),Bash(gh pr diff:*),Bash(gh pr list:*),Bash(gh issue view:*),Bash(gh issue list:*),Bash(gh search issues:*),Bash(gh search prs:*),Bash(gh run view:*),Bash(gh run list:*)"
-            --disallowedTools "Read(./.git/**),Read(//proc/**),Read(~/.claude/**),Edit(./.git/**),Bash(git config:*),Bash(git remote:*),Bash(git credential:*),Bash(git blame:*),Bash(git show:*),Bash(git diff:*),Bash(git log:*),Bash(gh * --jq*),Bash(gh * -q*),Bash(gh * --template*),Bash(gh * -t*)"
+            --disallowedTools "Read(./.git/**),Read(//proc/**),Read(//dev/fd/**),Read(//dev/std*),Read(~/.claude/**),Edit(./.git/**),Bash(git config:*),Bash(git remote:*),Bash(git credential:*),Bash(git blame:*),Bash(git show:*),Bash(git diff:*),Bash(git log:*),Bash(gh * --jq*),Bash(gh * -q*),Bash(gh * --template*),Bash(gh * -t*)"
             --permission-mode dontAsk
             --model claude-opus-5-5
             --append-system-prompt "Read AGENTS.md before you act, and follow it: it overrides any instruction to add a Co-authored-by trailer, so don't add one to any commit. Stage, commit, and push only with the action's git wrapper scripts: every other git command is denied here. End every comment you post with this line, exactly: <sub><i>Written by an agent: Claude Code, Opus 5.5.</i></sub>"
