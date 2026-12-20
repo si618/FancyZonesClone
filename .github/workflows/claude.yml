@@ -68,7 +68,7 @@ jobs:
             sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
           fi
       - uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
-        # The action passes this to Claude Code (action.yml:318 at v1.0.293), which then strips credentials,
+        # The action passes this to Claude Code (action.yml:318 at v1.0.298), which then strips credentials,
         # CLAUDE_CODE_OAUTH_TOKEN and other Anthropic and cloud ones among them, from the environment of Bash and the
         # other subprocesses it starts. It leaves GitHub tokens, so the shell keeps GH_TOKEN and GITHUB_TOKEN from the
         # env block below (code.claude.com/docs/en/env-vars). The scrub is best-effort (docs/security.md:19). With
@@ -80,8 +80,8 @@ jobs:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # AGENTS.md bans co-author trailers in history.
           #
-          # The action exports the app's token as GITHUB_TOKEN and GH_TOKEN (src/entrypoints/run.ts:280-281 at
-          # v1.0.293), and Claude's process and shell inherit them (base-action/src/parse-sdk-options.ts:298). The env
+          # The action exports the app's token as GITHUB_TOKEN and GH_TOKEN (src/entrypoints/run.ts:281-282 at
+          # v1.0.298), and Claude's process and shell inherit them (base-action/src/parse-sdk-options.ts:298). The env
           # block, which the action documents for Claude's environment in docs/configuration.md, replaces both with
           # the job's read-only token. The comment and CI servers keep their own: each gets GITHUB_TOKEN in its own
           # config (src/mcp/install-mcp-server.ts), and that wins over the env block.
