@@ -34,15 +34,15 @@
       },
       "TUnit": {
         "type": "Direct",
-        "requested": "[1.87.12, )",
-        "resolved": "1.87.12",
-        "contentHash": "Cpxs5iyO0FTr0hyASceK8kl53E9GGUw3SK1QmD3pprTpkqTqvM+iyzlqD/SMe4+8CbP6ZpQw4R+MaoZ2oY14qQ==",
+        "requested": "[1.95.8, )",
+        "resolved": "1.95.8",
+        "contentHash": "T/89+bH/n7JB2Vt+hODVLdXuHZ9lH7rz6LTiC/fom6Ld94R3fG0E7XtQB4oQ1d3hzYuHsztjAIuZnjz1yOM2Mg==",
         "dependencies": {
           "Microsoft.Testing.Extensions.CodeCoverage": "18.12.0",
           "Microsoft.Testing.Extensions.Telemetry": "2.5.3",
           "Microsoft.Testing.Extensions.TrxReport": "2.5.3",
-          "TUnit.Assertions": "1.87.12",
-          "TUnit.Engine": "1.87.12"
+          "TUnit.Assertions": "1.95.8",
+          "TUnit.Engine": "1.95.8"
         }
       },
       "Microsoft.ApplicationInsights": {
@@ -117,23 +117,23 @@
       },
       "TUnit.Assertions": {
         "type": "Transitive",
-        "resolved": "1.87.12",
-        "contentHash": "jyPHuEj+d5Ba6+ZWzzptfn9blTLRCDaj6yUPUEFvRk0jH3XdKRr7w/4JrBliFlNnzNFoFwYp/LnRFsT28EL7+g=="
+        "resolved": "1.95.8",
+        "contentHash": "rpfIYC2Z2xfZqi+6irJWo8+A/x4qrhphwzpa789ENKDoD0eGMUgIG35KNz1acFtGqSZQIMtgUPLGBZoETAULiQ=="
       },
       "TUnit.Core": {
         "type": "Transitive",
-        "resolved": "1.87.12",
-        "contentHash": "++7fLI7pTnFbdchOkcJ4siVRtcRpTqyS+XjjWO+zPeL1yZ05xjpcloFzNe0tz7+BuZCAbQ6JyVh1hzb9GH7lNQ=="
+        "resolved": "1.95.8",
+        "contentHash": "dILgCBXl1+rqereZ59YeVWL4QsBhmfhYg0/jYLEACnbNGdl9Y/GGlLf44tjkDX4q4LgXGrazw/EBeAr65UVQKg=="
       },
       "TUnit.Engine": {
         "type": "Transitive",
-        "resolved": "1.87.12",
-        "contentHash": "M7FaSxa5A/kFD5xOZSkKtxtZFCIKbd0wZd9S+U7g98aspeeeM9zlCFBJTT47bOa8s79cMWtuY5RbtQ9ORA9kGQ==",
+        "resolved": "1.95.8",
+        "contentHash": "dKa4MRFpSkSFHZTbWvRoU+qa+anQQyNiSMgSnUQBRvucOvxNUv4cN0zlch25Xt6Vr+l2L60/Y6Fn3+ivKJAF4A==",
         "dependencies": {
           "Microsoft.Testing.Extensions.TrxReport.Abstractions": "2.5.3",
           "Microsoft.Testing.Platform": "2.5.3",
           "Microsoft.Testing.Platform.MSBuild": "2.5.3",
-          "TUnit.Core": "1.87.12"
+          "TUnit.Core": "1.95.8"
         }
       },
       "fancyzonesclone.core": {
